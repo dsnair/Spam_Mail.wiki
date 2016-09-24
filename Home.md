@@ -1,4 +1,4 @@
-# Welcome to the Spam-Mail wiki!
+# Welcome to the Spam_Mail wiki!
 
 ## Project Description
 
